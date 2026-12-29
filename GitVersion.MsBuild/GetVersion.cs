@@ -62,19 +62,19 @@ public class GetVersion : GitVersionTaskBase
     public string Patch { get; set; } = string.Empty;
 
     [Output]
-    public string PreReleaseLabel { get; set; } = string.Empty;
-
-    [Output]
     public string PreReleaseLabelName { get; set; } = string.Empty;
-
-    [Output]
-    public string PreReleaseLabelWithDash { get; set; } = string.Empty;
 
     [Output]
     public string PreReleaseLabelNameWithDash { get; set; } = string.Empty;
 
     [Output]
     public string PreReleaseNumber { get; set; } = string.Empty;
+
+    [Output]
+    public string PreReleaseLabel { get; set; } = string.Empty;
+
+    [Output]
+    public string PreReleaseLabelWithDash { get; set; } = string.Empty;
 
     [Output]
     [Obsolete("PreReleaseTag has been renamed to PreReleaseLabel in GitVersion v7, and the old PreReleaseLabel has been renamed to PreReleaseLabelName.")]
